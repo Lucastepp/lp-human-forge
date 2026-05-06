@@ -1,0 +1,9 @@
+<section class="case-grid" aria-label="Example website directions">
+  @for (item of cases(); track item.title) {
+    <article class="case-card">
+      <span>{{ item.type }}</span>
+      <h3>{{ item.title }}</h3>
+      <p>{{ item.tone }}</p>
+    </article>
+  }
+</section>

@@ -1,0 +1,42 @@
+.apps-section {
+  width: var(--content-width);
+  margin: 0 auto;
+  padding: var(--section-padding) 0;
+  border-top: 1px solid rgba(246, 240, 228, 0.12);
+  border-bottom: 1px solid rgba(246, 240, 228, 0.12);
+}
+
+h2 {
+  margin: 0;
+  color: var(--color-cream);
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 6vw, 6.2rem);
+  line-height: 0.92;
+  letter-spacing: 0;
+}
+
+.apps-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  max-width: 880px;
+  margin-top: 32px;
+
+  p {
+    color: var(--color-muted);
+    font-size: 1.05rem;
+    line-height: 1.65;
+  }
+}
+
+@media (max-width: 900px) {
+  .apps-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .apps-section {
+    width: var(--content-width-mobile);
+  }
+}

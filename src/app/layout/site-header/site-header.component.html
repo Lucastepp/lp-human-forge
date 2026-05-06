@@ -1,0 +1,22 @@
+<nav class="topbar" aria-label="Main navigation">
+  <a class="brand" routerLink="/" aria-label="Human Forge home">
+    <span class="brand-mark">HF</span>
+    <span>Human Forge</span>
+  </a>
+
+  <div class="nav-links">
+    @for (item of navItems(); track item.label) {
+      @if (item.href) {
+        <a [class.nav-cta]="item.variant === 'cta'" [href]="item.href">{{ item.label }}</a>
+      } @else {
+        <a
+          [class.nav-cta]="item.variant === 'cta'"
+          [fragment]="item.fragment"
+          [routerLink]="item.route"
+        >
+          {{ item.label }}
+        </a>
+      }
+    }
+  </div>
+</nav>

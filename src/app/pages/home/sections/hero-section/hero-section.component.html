@@ -1,0 +1,34 @@
+<section class="hero" id="top">
+  <div class="hero-copy">
+    <p class="eyebrow">{{ hero().eyebrow }}</p>
+    <h1>{{ hero().title }}</h1>
+    <p class="tagline">{{ hero().tagline }}</p>
+    <p class="intro">{{ hero().intro }}</p>
+
+    <div class="hero-actions" aria-label="Primary actions">
+      <a class="button primary" [href]="hero().primaryAction.href">{{ hero().primaryAction.label }}</a>
+      <a class="button ghost" [href]="hero().secondaryAction.href">{{ hero().secondaryAction.label }}</a>
+    </div>
+  </div>
+
+  <div class="forge-board" aria-label="Human Forge service board">
+    <div class="board-frame">
+      <div class="forge-card forge-card-main">
+        <span class="tiny-label">{{ hero().concept.label }}</span>
+        <strong>{{ hero().concept.title }}</strong>
+        <p>{{ hero().concept.summary }}</p>
+      </div>
+      <div class="forge-preview">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="forge-strip">
+        @for (step of hero().concept.steps; track step) {
+          <span>{{ step }}</span>
+        }
+      </div>
+    </div>
+  </div>
+</section>

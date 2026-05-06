@@ -1,0 +1,20 @@
+<main class="page-shell">
+  <section class="page-hero">
+    <p class="eyebrow">Website examples</p>
+    <h1>Sites that look like the business, not the builder.</h1>
+    <p>
+      This will become the proof wall: live client sites, concept builds,
+      before-and-after rebuilds and niche pages for local SEO.
+    </p>
+  </section>
+
+  <section class="example-grid" aria-label="Website example categories">
+    @for (example of examples; track example.sector) {
+      <article>
+        <span>{{ example.status }}</span>
+        <h2>{{ example.sector }}</h2>
+        <p>{{ example.title }}</p>
+      </article>
+    }
+  </section>
+</main>

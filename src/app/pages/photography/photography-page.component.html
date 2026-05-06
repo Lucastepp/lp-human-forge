@@ -1,0 +1,20 @@
+<main class="photo-page">
+  <section class="photo-hero">
+    <p class="eyebrow">Food photography + human video</p>
+    <h1>Real food. Real hands. Real reasons to visit.</h1>
+    <p>
+      A page for food shoots, venue details, staff portraits and short human
+      story videos. Built for restaurants, cafes, takeaways and makers near
+      London or Medway.
+    </p>
+  </section>
+
+  <section class="shot-grid" aria-label="Photography package examples">
+    @for (shot of shots; track shot) {
+      <article>
+        <div class="shot-art"></div>
+        <h2>{{ shot }}</h2>
+      </article>
+    }
+  </section>
+</main>

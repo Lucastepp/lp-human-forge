@@ -1,0 +1,9 @@
+<section class="apps-section" id="apps">
+  <p class="eyebrow">{{ content().eyebrow }}</p>
+  <h2>{{ content().title }}</h2>
+  <div class="apps-grid">
+    @for (point of content().points; track point) {
+      <p>{{ point }}</p>
+    }
+  </div>
+</section>

@@ -1,0 +1,8 @@
+.site-shell {
+  min-height: 100dvh;
+  overflow: hidden;
+  background:
+    linear-gradient(120deg, rgba(235, 73, 38, 0.18), transparent 28%),
+    linear-gradient(260deg, rgba(44, 122, 120, 0.26), transparent 32%),
+    var(--color-bg);
+}
